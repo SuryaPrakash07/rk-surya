@@ -1,0 +1,18 @@
+{
+  "name": "rk-vasool",
+  "version": "1.0.0",
+  "description": "RK Vasool - loan collection business suite with real backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
